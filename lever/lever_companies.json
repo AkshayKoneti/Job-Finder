@@ -1,0 +1,18 @@
+[
+  {"name": "Netflix", "token": "netflix"},
+  {"name": "Palantir", "token": "palantir"},
+  {"name": "Reddit", "token": "reddit"},
+  {"name": "Eventbrite", "token": "eventbrite"},
+  {"name": "Binance", "token": "binance"},
+  {"name": "Ledger", "token": "ledger"},
+  {"name": "CoinGecko", "token": "coingecko"},
+  {"name": "CoinMarketCap", "token": "coinmarketcap"},
+  {"name": "Safe", "token": "safe"},
+  {"name": "Arbitrum Foundation", "token": "arbitrum-foundation"},
+  {"name": "Anduril Industries", "token": "anduril"},
+  {"name": "Plaid", "token": "plaid"},
+  {"name": "Finch", "token": "finch"},
+  {"name": "Wealthfront", "token": "wealthfront"},
+  {"name": "Novara", "token": "novara"},
+  {"name": "Leadership Connect", "token": "leadershipconnect"}
+]

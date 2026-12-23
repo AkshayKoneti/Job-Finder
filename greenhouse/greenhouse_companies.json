@@ -1,0 +1,952 @@
+[
+  {
+    "name": "1Password",
+    "token": "1password",
+    "verified": true
+  },
+  {
+    "name": "Affirm",
+    "token": "affirm",
+    "verified": true
+  },
+  {
+    "name": "Airbnb",
+    "token": "airbnb",
+    "verified": true
+  },
+  {
+    "name": "Airtable",
+    "token": "airtable",
+    "verified": true
+  },
+  {
+    "name": "Alarm.com",
+    "token": "alarmcom",
+    "verified": true
+  },
+  {
+    "name": "Allara Health",
+    "token": "allarahealth",
+    "verified": true
+  },
+  {
+    "name": "Amplitude",
+    "token": "amplitude",
+    "verified": true
+  },
+  {
+    "name": "Amtech Software",
+    "token": "amtechsoftware",
+    "verified": true
+  },
+  {
+    "name": "Anduril Industries",
+    "token": "andurilindustries",
+    "verified": true
+  },
+  {
+    "name": "Anthropic",
+    "token": "anthropic",
+    "verified": true
+  },
+  {
+    "name": "Asana",
+    "token": "asana",
+    "verified": true
+  },
+  {
+    "name": "Aurora Innovation",
+    "token": "aurora",
+    "verified": true
+  },
+  {
+    "name": "Automattic",
+    "token": "automatticcareers",
+    "verified": true
+  },
+  {
+    "name": "Bandwidth",
+    "token": "bandwidth",
+    "verified": true
+  },
+  {
+    "name": "Benchling",
+    "token": "benchling",
+    "verified": true
+  },
+  {
+    "name": "Braze",
+    "token": "braze",
+    "verified": true
+  },
+  {
+    "name": "Brex",
+    "token": "brex",
+    "verified": true
+  },
+  {
+    "name": "Canopy (CanopyTax)",
+    "token": "canopytax",
+    "verified": true
+  },
+  {
+    "name": "Carta",
+    "token": "carta",
+    "verified": true
+  },
+  {
+    "name": "Censys",
+    "token": "censys",
+    "verified": true
+  },
+  {
+    "name": "Cerebras Systems",
+    "token": "cerebrassystems",
+    "verified": true
+  },
+  {
+    "name": "Chime",
+    "token": "chime",
+    "verified": true
+  },
+  {
+    "name": "Cloudflare",
+    "token": "cloudflare",
+    "verified": true
+  },
+  {
+    "name": "Cockroach Labs",
+    "token": "cockroachlabs",
+    "verified": true
+  },
+  {
+    "name": "Cohere",
+    "token": "cohere",
+    "verified": true
+  },
+  {
+    "name": "Cohere Health",
+    "token": "coherehealth",
+    "verified": true
+  },
+  {
+    "name": "Coinbase",
+    "token": "coinbase",
+    "verified": true
+  },
+  {
+    "name": "Confluent",
+    "token": "confluent",
+    "verified": true
+  },
+  {
+    "name": "Corelight",
+    "token": "corelight",
+    "verified": true
+  },
+  {
+    "name": "CoreWeave",
+    "token": "coreweave",
+    "verified": true
+  },
+  {
+    "name": "Covera Health",
+    "token": "coverahealth",
+    "verified": true
+  },
+  {
+    "name": "Cruise",
+    "token": "cruise",
+    "verified": true
+  },
+  {
+    "name": "Databricks",
+    "token": "databricks",
+    "verified": true
+  },
+  {
+    "name": "Datadog",
+    "token": "datadog",
+    "verified": true
+  },
+  {
+    "name": "dbt Labs",
+    "token": "dbtlabsinc",
+    "verified": true
+  },
+  {
+    "name": "Defense Unicorns",
+    "token": "defenseunicorns",
+    "verified": true
+  },
+  {
+    "name": "DigitalOcean",
+    "token": "digitalocean98",
+    "verified": true
+  },
+  {
+    "name": "Discord",
+    "token": "discord",
+    "verified": true
+  },
+  {
+    "name": "Docker",
+    "token": "docker",
+    "verified": true
+  },
+  {
+    "name": "DoorDash",
+    "token": "doordashusa",
+    "verified": true
+  },
+  {
+    "name": "Dropbox",
+    "token": "dropbox",
+    "verified": true
+  },
+  {
+    "name": "Duolingo",
+    "token": "duolingo",
+    "verified": true
+  },
+  {
+    "name": "Elastic",
+    "token": "elastic",
+    "verified": true
+  },
+  {
+    "name": "ezCater",
+    "token": "ezcaterinc",
+    "verified": true
+  },
+  {
+    "name": "Fastly",
+    "token": "fastly",
+    "verified": true
+  },
+  {
+    "name": "Figma",
+    "token": "figma",
+    "verified": true
+  },
+  {
+    "name": "Flexport",
+    "token": "flexport",
+    "verified": true
+  },
+  {
+    "name": "Flock Safety",
+    "token": "flocksafety",
+    "verified": true
+  },
+  {
+    "name": "Fly.io",
+    "token": "flyio",
+    "verified": true
+  },
+  {
+    "name": "Gemini",
+    "token": "gemini",
+    "verified": true
+  },
+  {
+    "name": "GitLab",
+    "token": "gitlab",
+    "verified": true
+  },
+  {
+    "name": "Gong.io",
+    "token": "gongio",
+    "verified": true
+  },
+  {
+    "name": "Grafana Labs",
+    "token": "grafanalabs",
+    "verified": true
+  },
+  {
+    "name": "Groq",
+    "token": "groq",
+    "verified": true
+  },
+  {
+    "name": "Gusto",
+    "token": "gusto",
+    "verified": true
+  },
+  {
+    "name": "HashiCorp",
+    "token": "hashicorp",
+    "verified": true
+  },
+  {
+    "name": "Highspot",
+    "token": "highspot",
+    "verified": true
+  },
+  {
+    "name": "Hightouch",
+    "token": "hightouch",
+    "verified": true
+  },
+  {
+    "name": "Hugging Face",
+    "token": "huggingface",
+    "verified": true
+  },
+  {
+    "name": "Inspiren",
+    "token": "inspiren",
+    "verified": true
+  },
+  {
+    "name": "Instacart",
+    "token": "instacart",
+    "verified": true
+  },
+  {
+    "name": "Iterable",
+    "token": "iterable",
+    "verified": true
+  },
+  {
+    "name": "Iterative Health",
+    "token": "iterativehealth",
+    "verified": true
+  },
+  {
+    "name": "IVX Health",
+    "token": "ivxhealth",
+    "verified": true
+  },
+  {
+    "name": "Kajabi",
+    "token": "kajabi",
+    "verified": true
+  },
+  {
+    "name": "Kapitus",
+    "token": "kapitus",
+    "verified": true
+  },
+  {
+    "name": "Klaviyo",
+    "token": "klaviyo",
+    "verified": true
+  },
+  {
+    "name": "Kraken",
+    "token": "kraken",
+    "verified": true
+  },
+  {
+    "name": "LaunchDarkly",
+    "token": "launchdarkly",
+    "verified": true
+  },
+  {
+    "name": "Life360",
+    "token": "life360",
+    "verified": true
+  },
+  {
+    "name": "Loop",
+    "token": "loop",
+    "verified": true
+  },
+  {
+    "name": "Lyft",
+    "token": "lyft",
+    "verified": true
+  },
+  {
+    "name": "Mark43",
+    "token": "mark43",
+    "verified": true
+  },
+  {
+    "name": "Maven Clinic",
+    "token": "mavenclinic",
+    "verified": true
+  },
+  {
+    "name": "Mercury",
+    "token": "mercury",
+    "verified": true
+  },
+  {
+    "name": "Midi Health",
+    "token": "midihealth",
+    "verified": true
+  },
+  {
+    "name": "Mixpanel",
+    "token": "mixpanel",
+    "verified": true
+  },
+  {
+    "name": "MongoDB",
+    "token": "mongodb",
+    "verified": true
+  },
+  {
+    "name": "Motional",
+    "token": "motional",
+    "verified": true
+  },
+  {
+    "name": "Mozilla",
+    "token": "mozilla",
+    "verified": true
+  },
+  {
+    "name": "Nametag",
+    "token": "nametag",
+    "verified": true
+  },
+  {
+    "name": "Natera",
+    "token": "natera",
+    "verified": true
+  },
+  {
+    "name": "Netlify",
+    "token": "netlify",
+    "verified": true
+  },
+  {
+    "name": "Netskope",
+    "token": "netskope",
+    "verified": true
+  },
+  {
+    "name": "New Relic",
+    "token": "newrelic",
+    "verified": true
+  },
+  {
+    "name": "Notion",
+    "token": "notion",
+    "verified": true
+  },
+  {
+    "name": "Nuro",
+    "token": "nuro",
+    "verified": true
+  },
+  {
+    "name": "Okta",
+    "token": "okta",
+    "verified": true
+  },
+  {
+    "name": "OKX",
+    "token": "okx",
+    "verified": true
+  },
+  {
+    "name": "Oscar Health",
+    "token": "oscar",
+    "verified": true
+  },
+  {
+    "name": "Oura",
+    "token": "oura",
+    "verified": true
+  },
+  {
+    "name": "PagerDuty",
+    "token": "pagerduty",
+    "verified": true
+  },
+  {
+    "name": "Palantir",
+    "token": "palantir",
+    "verified": true
+  },
+  {
+    "name": "Pendo",
+    "token": "pendo",
+    "verified": true
+  },
+  {
+    "name": "Pinterest",
+    "token": "pinterest",
+    "verified": true
+  },
+  {
+    "name": "Plaid",
+    "token": "plaid",
+    "verified": true
+  },
+  {
+    "name": "Planet",
+    "token": "planetlabs",
+    "verified": true
+  },
+  {
+    "name": "Point72",
+    "token": "point72",
+    "verified": true
+  },
+  {
+    "name": "Postman",
+    "token": "postman",
+    "verified": true
+  },
+  {
+    "name": "Qualified Health",
+    "token": "qualifiedhealth",
+    "verified": true
+  },
+  {
+    "name": "Ramp",
+    "token": "ramp",
+    "verified": true
+  },
+  {
+    "name": "Reddit",
+    "token": "reddit",
+    "verified": true
+  },
+  {
+    "name": "Relativity Space",
+    "token": "relativity",
+    "verified": true
+  },
+  {
+    "name": "Retool",
+    "token": "retool",
+    "verified": true
+  },
+  {
+    "name": "Rippling",
+    "token": "rippling",
+    "verified": true
+  },
+  {
+    "name": "Robinhood",
+    "token": "robinhood",
+    "verified": true
+  },
+  {
+    "name": "Roblox",
+    "token": "roblox",
+    "verified": true
+  },
+  {
+    "name": "Robots and Pencils",
+    "token": "robotsandpencils",
+    "verified": true
+  },
+  {
+    "name": "Rocket Lab",
+    "token": "rocketlab",
+    "verified": true
+  },
+  {
+    "name": "Rubrik",
+    "token": "rubrik",
+    "verified": true
+  },
+  {
+    "name": "Runway",
+    "token": "runwayml",
+    "verified": true
+  },
+  {
+    "name": "SambaNova Systems",
+    "token": "sambanova",
+    "verified": true
+  },
+  {
+    "name": "Samsara",
+    "token": "samsara",
+    "verified": true
+  },
+  {
+    "name": "Scale AI",
+    "token": "scaleai",
+    "verified": true
+  },
+  {
+    "name": "SentinelOne",
+    "token": "sentinelone",
+    "verified": true
+  },
+  {
+    "name": "Sentry",
+    "token": "sentry",
+    "verified": true
+  },
+  {
+    "name": "Shield AI",
+    "token": "shieldai",
+    "verified": true
+  },
+  {
+    "name": "Shopify",
+    "token": "shopify",
+    "verified": true
+  },
+  {
+    "name": "Sigma Computing",
+    "token": "sigmacomputing",
+    "verified": true
+  },
+  {
+    "name": "Similarweb",
+    "token": "similarweb",
+    "verified": true
+  },
+  {
+    "name": "Snyk",
+    "token": "snyk",
+    "verified": true
+  },
+  {
+    "name": "SoFi",
+    "token": "sofi",
+    "verified": true
+  },
+  {
+    "name": "SoundHound AI",
+    "token": "soundhoundinc",
+    "verified": true
+  },
+  {
+    "name": "StockX",
+    "token": "stockx",
+    "verified": true
+  },
+  {
+    "name": "Stripe",
+    "token": "stripe",
+    "verified": true
+  },
+  {
+    "name": "Sumo Logic",
+    "token": "sumologic",
+    "verified": true
+  },
+  {
+    "name": "The New York Times",
+    "token": "thenewyorktimes",
+    "verified": true
+  },
+  {
+    "name": "Toast",
+    "token": "toast",
+    "verified": true
+  },
+  {
+    "name": "Together AI",
+    "token": "togetherai",
+    "verified": true
+  },
+  {
+    "name": "Transcend",
+    "token": "transcendinc",
+    "verified": true
+  },
+  {
+    "name": "Twilio",
+    "token": "twilio",
+    "verified": true
+  },
+  {
+    "name": "Upbound",
+    "token": "upbound",
+    "verified": true
+  },
+  {
+    "name": "Upwave",
+    "token": "survata",
+    "verified": true
+  },
+  {
+    "name": "Upwork",
+    "token": "upwork",
+    "verified": true
+  },
+  {
+    "name": "Varda Space Industries",
+    "token": "varda",
+    "verified": true
+  },
+  {
+    "name": "Vercel",
+    "token": "vercel",
+    "verified": true
+  },
+  {
+    "name": "Verkada",
+    "token": "verkada",
+    "verified": true
+  },
+  {
+    "name": "Vimeo",
+    "token": "vimeo",
+    "verified": true
+  },
+  {
+    "name": "Vivian Health",
+    "token": "vivian",
+    "verified": true
+  },
+  {
+    "name": "Waymo",
+    "token": "waymo",
+    "verified": true
+  },
+  {
+    "name": "Webflow",
+    "token": "webflow",
+    "verified": true
+  },
+  {
+    "name": "Weights & Biases",
+    "token": "weightsandbiases",
+    "verified": true
+  },
+  {
+    "name": "Wiz",
+    "token": "wizinc",
+    "verified": true
+  },
+  {
+    "name": "Zipline",
+    "token": "flyzipline",
+    "verified": true
+  },
+  {
+    "name": "Zocalo Health",
+    "token": "zocalohealth",
+    "verified": true
+  },
+  {
+    "name": "Zoox",
+    "token": "zoox",
+    "verified": true
+  },
+  {
+    "name": "Hinge Health",
+    "token": "hingehealth",
+    "verified": false
+  },
+  {
+    "name": "Included Health",
+    "token": "includedhealth",
+    "verified": false
+  },
+  {
+    "name": "Devoted Health",
+    "token": "devotedhealth",
+    "verified": false
+  },
+  {
+    "name": "Cityblock Health",
+    "token": "cityblockhealth",
+    "verified": false
+  },
+  {
+    "name": "Ro (Roman)",
+    "token": "ro",
+    "verified": false
+  },
+  {
+    "name": "Hims & Hers",
+    "token": "hims",
+    "verified": false
+  },
+  {
+    "name": "GoodRx",
+    "token": "goodrx",
+    "verified": false
+  },
+  {
+    "name": "Spring Health",
+    "token": "springhealth",
+    "verified": false
+  },
+  {
+    "name": "Headway",
+    "token": "headway",
+    "verified": false
+  },
+  {
+    "name": "Carrot Fertility",
+    "token": "carrotfertility",
+    "verified": false
+  },
+  {
+    "name": "Grow Therapy",
+    "token": "growtherapy",
+    "verified": false
+  },
+  {
+    "name": "Cedar",
+    "token": "cedar",
+    "verified": false
+  },
+  {
+    "name": "Wheel",
+    "token": "wheel",
+    "verified": false
+  },
+  {
+    "name": "Firefly Health",
+    "token": "fireflyhealth",
+    "verified": false
+  },
+  {
+    "name": "Parsley Health",
+    "token": "parsleyhealth",
+    "verified": false
+  },
+  {
+    "name": "Ophelia",
+    "token": "opheliahealth",
+    "verified": false
+  },
+  {
+    "name": "Brightline",
+    "token": "brightline",
+    "verified": false
+  },
+  {
+    "name": "Sword Health",
+    "token": "swordhealth",
+    "verified": false
+  },
+  {
+    "name": "Calm",
+    "token": "calm",
+    "verified": false
+  },
+  {
+    "name": "Headspace",
+    "token": "headspace",
+    "verified": false
+  },
+  {
+    "name": "Lattice",
+    "token": "lattice",
+    "verified": false
+  },
+  {
+    "name": "Culture Amp",
+    "token": "cultureamp",
+    "verified": false
+  },
+  {
+    "name": "Checkr",
+    "token": "checkr",
+    "verified": false
+  },
+  {
+    "name": "Front",
+    "token": "frontapp",
+    "verified": false
+  },
+  {
+    "name": "Loom",
+    "token": "loom",
+    "verified": false
+  },
+  {
+    "name": "Calendly",
+    "token": "calendly",
+    "verified": false
+  },
+  {
+    "name": "Miro",
+    "token": "miro",
+    "verified": false
+  },
+  {
+    "name": "monday.com",
+    "token": "monday",
+    "verified": false
+  },
+  {
+    "name": "Typeform",
+    "token": "typeform",
+    "verified": false
+  },
+  {
+    "name": "Segment",
+    "token": "segment",
+    "verified": false
+  },
+  {
+    "name": "mParticle",
+    "token": "mparticle",
+    "verified": false
+  },
+  {
+    "name": "Snowflake",
+    "token": "snowflake",
+    "verified": false
+  },
+  {
+    "name": "CircleCI",
+    "token": "circleci",
+    "verified": false
+  },
+  {
+    "name": "Buildkite",
+    "token": "buildkite",
+    "verified": false
+  },
+  {
+    "name": "Optimizely",
+    "token": "optimizely",
+    "verified": false
+  },
+  {
+    "name": "Contentful",
+    "token": "contentful",
+    "verified": false
+  },
+  {
+    "name": "Algolia",
+    "token": "algolia",
+    "verified": false
+  },
+  {
+    "name": "Justworks",
+    "token": "justworks",
+    "verified": false
+  },
+  {
+    "name": "Remote",
+    "token": "remotecom",
+    "verified": false
+  },
+  {
+    "name": "Deel",
+    "token": "deel",
+    "verified": false
+  },
+  {
+    "name": "Temporal Technologies",
+    "token": "temporaltechnologies",
+    "verified": true
+  },
+  {
+    "name": "Fivetran",
+    "token": "fivetran",
+    "verified": true
+  },
+  {
+    "name": "ClickHouse",
+    "token": "clickhouse",
+    "verified": true
+  },
+  {
+    "name": "Nebius",
+    "token": "nebius",
+    "verified": true
+  }
+]
